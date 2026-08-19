@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_truth_simulation",
+  "source_file": "ltmle_2015-11-30.sas",
+  "source_blob_sha": "f7056e0071dde2721c229020a4022921eb98cd0c",
+  "source_commit": "125186994731902d64790cb5b40d7bc611ca8ffa",
+  "notes": "Adapted from the %LET mechanism parameters (g0_A, Q0_dL, g0_dC, Q0_dN, lines 30-47) and the %TRUTH macro (lines 82-127) of ltmle_2015-11-30.sas, which simulate the longitudinal data-generating mechanism and compute the true intervention-specific means psi_0 that the TMLE estimator targets. Formulas copied verbatim; Monte Carlo sample size reduced from 1,000,000 to 2,000 (further capped to 100 rows by the unlicensed-tier obs limit) so the run completes quickly; no external libname/include, output stays in WORK."
+}

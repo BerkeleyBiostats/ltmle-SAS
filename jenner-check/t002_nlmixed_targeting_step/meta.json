@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_nlmixed_targeting_step",
+  "source_file": "LTMLE/TMLE_RCS_DISSERTATION_042113.sas",
+  "source_blob_sha": "a88f448ce985385c6300cd3674a596f27c26b149",
+  "source_commit": "125186994731902d64790cb5b40d7bc611ca8ffa",
+  "notes": "Adapted from the 'FIT epsilon_(K)' / 'UPDATE Qbar_(K)' targeting step inside the %TMLE_RCS macro (approx. source lines 196-233): the PROC NLMIXED one-step TMLE update via a user-specified GENERAL() log-likelihood clever-covariate submodel. The formulas (Qbar_star expression, logL expression, model statement) are copied verbatim. The surrounding macro reads Qbar/H from %include files generated upstream by %LOGIT/%SUPERLEARNER (a separate BerkeleyBiostats/SuperLearner-SAS repo, not vendored here) and iterates over K+1 time-points; this bundle substitutes a small 20-subject mock 'active set' dataset (H, Qbar, dead, N) with the shape the real macro would have produced at one time-step, and runs the exact fitting/update code unmodified against it."
+}

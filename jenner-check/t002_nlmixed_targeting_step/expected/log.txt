@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to TMLE_RCS: FIT AND APPLY THE TARGETING STEP eps_K (mock active set, K=10).
+NOTE: DATA tmle
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote tmle (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmle
+
+
+NOTE: Read 20 rows from tmle.
+NOTE: Wrote tmle (20 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC NLMIXED data=tmle
+
+NOTE: Using nlmixed_renderer.py wrapper
+NOTE: Wrote NLMIXED dataset: _eps (1 rows)
+NOTE: PROC NLMIXED completed.
+NOTE: DATA _null_
+
+
+NOTE: Read 1 rows from _eps.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tmle
+
+
+NOTE: Read 20 rows from tmle.
+NOTE: Wrote tmle (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE2 changed to FITTED eps_K.
+NOTE: DATA _null_
+
+NOTE: DATA _null_ completed. Output written to FILE PRINT
+NOTE: Option TITLE2 changed to UPDATED Qbar_star PER SUBJECT.
+NOTE: PROC PRINT data=tmle
+
+NOTE: PROC PRINT completed: 20 observations printed, 5 variables

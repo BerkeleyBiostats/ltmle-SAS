@@ -1,0 +1,60 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option TITLE changed to TMLE FOR CUMULATIVE DEATH PROBABILITY AT TIME K+1: SIMULATION (scaled-down).
+NOTE: Option TITLE2 changed to COMPUTE TRUE INTERVENTION SPECIFIC MEANS: psi_0.
+NOTE: DATA truth
+
+
+NOTE: Wrote truth (100 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.32 seconds
+  cpu   0.32 seconds
+NOTE: DATA psi0
+
+
+NOTE: Read 100 rows from truth.
+NOTE: Wrote psi0 (10 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset truth_Y1 has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 5 rows from truth_Y1.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA truth
+
+
+NOTE: Wrote truth (100 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.21 seconds
+  cpu   0.21 seconds
+NOTE: DATA psi0
+
+
+NOTE: Read 100 rows from truth.
+NOTE: Wrote psi0 (10 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset truth_Y0 has 5 observations and 4 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA _null_
+
+
+NOTE: Read 5 rows from truth_Y0.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE2 changed to SIMULATION SETTINGS.
+NOTE: DATA _null_
+
+NOTE: DATA _null_ completed. Output written to FILE PRINT
+NOTE: PROC PRINT data=psi0
+
+NOTE: PROC PRINT completed: 10 observations printed, 15 variables

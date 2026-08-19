@@ -1,0 +1,71 @@
+                        TMLE_RCS: FIT AND APPLY THE TARGETING STEP eps_K (mock active set, K=10)
+
+
+                         The NLMIXED Procedure
+                         PROC NLMIXED
+
+    Alpha= 0.0500
+
+                           Specifications
+
+    Dependent Variable             N
+    Distribution for Dependent Variable General
+    Random Effects                 None
+    Distribution for Random Effects None
+    Subject Variable               None
+    Optimization Technique         Nelder-Mead Simplex with Quasi-Newton (L-BFGS-B) Refinement
+    Integration Method             None
+
+                             Dimensions
+
+    Observations Used                        15
+    Subjects                                 1
+    Max Obs Per Subject                      15
+    Parameters                               1
+    Quadrature Points                        0
+
+                          Fit Statistics
+
+    Description                                     Value
+    ---------------------------------------- ------------
+    -2 Log Likelihood                                86.0
+    AIC (smaller is better)                          88.0
+    AICC (smaller is better)                         88.3
+    BIC (smaller is better)                          88.7
+
+                       Parameter Estimates
+
+  Parameter        Estimate       StdErr       DF   tValue        Probt        Alpha
+  ----------     ----------   ----------   ------   ------   ----------   ----------
+  eps                2.1815       0.2804        1     7.78       0.0814         0.05
+
+    Optimization terminated successfully.
+
+eps_K = 2.1815240073486195
+                        TMLE_RCS: FIT AND APPLY THE TARGETING STEP eps_K (mock active set, K=10)
+                                             UPDATED Qbar_star PER SUBJECT
+
+
+  Obs  ID      H   Qbar  dead     Qbar_Star
+-----  --  -----  -----  ----  ------------
+    1   1  1.923  0.041     0    0.27472207
+    2   2  2.041  0.058     0  0.3529634539
+    3   3  1.786      1     1             1
+    4   4  2.222  0.072     0  0.4073716389
+    5   5  1.923  0.045     0  0.2945213851
+    6   6  2.083      1     1             1
+    7   7  1.786  0.029     0  0.2092409859
+    8   8  2.174  0.066     0  0.3850192369
+    9   9  1.923  0.038     0  0.2592434814
+   10  10  2.041      1     1             1
+   11  11  1.852  0.031     0  0.2208442259
+   12  12  2.222   0.07     0  0.4000719473
+   13  13  1.923  0.043     0   0.284738037
+   14  14  2.083      1     1             1
+   15  15  1.786  0.027     0  0.1973368121
+   16  16  2.174  0.064     0  0.3772567357
+   17  17  1.923   0.04     0  0.2696242464
+   18  18  2.041  0.052     0  0.3270436597
+   19  19  1.852      1     1             1
+   20  20  2.222  0.068     0  0.3926226946
+

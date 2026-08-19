@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T05:10:00Z",
+  "_captured_run_id": "r_f63ca5a10feb479788b997709dc017cd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA tmle",
+    "NOTE: PROC NLMIXED data=tmle",
+    "NOTE: PROC NLMIXED completed.",
+    "NOTE: PROC PRINT completed: 20 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
